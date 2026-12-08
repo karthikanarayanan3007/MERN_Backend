@@ -1,0 +1,84 @@
+<script>
+// let arr=[1,2,3,4,5,6,7]
+// console.log(arr);
+
+// arr.push(8,9,10)
+// console.log(arr);
+// console.log(arr);
+
+// arr.pop()
+// console.log(arr);
+// arr.unshift(0)
+// console.log(arr);
+// arr.shift();
+// console.log(arr);
+
+// arr.splice(1,5)
+// console.log(arr);
+
+// arr.slice
+
+// for each
+const arr=[3, 5, 9, 10, 12, 14]
+arr.forEach((e,i)=>{
+    // console.log(e*3);
+    if(e%3==0){
+        console.log(e);
+        
+    }
+    
+})
+
+//map
+const arrs=[{name:"react",price:50000},
+       {name:"java",price:60000},
+        {name:"python",price:65000},
+        {name:"html",price:70000}
+]
+const news =arrs.map((arrs)=>{
+    return arrs.name
+})
+console.log(news);
+
+
+//find
+ const rrs=[{name:"react",price:30000},
+       {name:"node",price:36000},
+        {name:"python",price:65000},
+        {name:"html",price:70000}]
+        const lulu=rrs.find((a) => a.price>30000)
+        console.log(lulu);
+        // const lulu=rrs.find((e)=>{
+        //     return e.price>30000
+            
+        
+        //console.log(lulu);
+
+//filter
+const rr=[{name:"react",price:3000},
+       {name:"js",price:6000},
+        {name:"css",price:5000},
+        {name:"html",price:70000}]
+        const rt=rr.filter((rr)=>{
+            return rr.price<7000
+        })
+console.log(rt);
+
+
+//reduce
+const sr=[{name:"react",price:30000},
+       {name:"js",price:20000},
+        {name:"css",price:10000},
+        {name:"html",price:30000},
+        {name}]
+        const aa=sr.reduce((e, i)=>{
+            return e+i.price
+        },0)
+        console.log(aa);
+
+
+
+
+
+        
+</script>

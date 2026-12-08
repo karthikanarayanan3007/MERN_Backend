@@ -1,0 +1,58 @@
+<script>
+//find filter
+const objarr = [
+    {name: "React", price: 40000},
+    {name: "JS", price: 5000},
+    {name: "CSS", price: 8000},
+    {name: "Node", price: 45000}
+];
+const find=objarr.find((e)=>{
+    return e.price>=5000&&e.price<=10000
+    
+})
+const filterr=objarr.filter((e)=>{
+    return e.price>=5000&&e.price<=10000
+    
+})
+        
+console.log(filterr);
+console.log(find);
+
+//shopping cart bill
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+const mul=cart.filter((e)=>{
+    return e.quantity>0
+
+})
+const kul=mul.map((e)=>{
+    return{ name:e.name ,subtotal: e.price*e.quantity}
+})
+const arr = [1600, 1200];
+const kal=arr.reduce((acc,e)=>{
+    return acc+e
+},0)
+console.log(mul);
+console.log(kul);
+console.log(kal);
+
+
+//callback
+
+const marks = [45, 60, 75];
+const may=marks.map((e)=>{
+    return e+5
+})
+const maa=may.forEach((e)=>{
+    console.log(e);
+    
+})
+console.log(may);
+// console.log(maa);
+
+
+
+</script>
