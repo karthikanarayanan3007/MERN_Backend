@@ -1,0 +1,63 @@
+<script>
+function taskone(username, callback) {
+    callback(username);
+}
+function hello(name) {
+    console.log("Hello"+name+",Great To See You!");
+}
+taskone("karthii", hello);
+
+
+
+
+function counter() {
+    let count = 0;
+    return function() {
+        count++;
+        console.log(count);
+    };
+}
+const result = counter();
+result();
+result();
+result();
+
+
+function checkOddOrEven(number) {
+    return new Promise(function (resolve, reject) {
+        if (number % 2 === 0) {
+            resolve("Even Number");
+        } else {
+            reject("Odd Number");
+        }
+    });
+}
+
+checkOddOrEven(10)
+.then(function(result) {
+    console.log(result);
+})
+.catch(function(error) {
+    console.log(error);
+});
+
+
+function waitThreeSeconds() {
+  return new Promise(function (resolve) {
+    setTimeout(function () {
+      resolve("Data Received Successfully");
+    }, 3000);
+  });
+}
+
+async function showDelayedMessage() {
+  console.log("Loading...");
+
+  const message = await waitThreeSeconds();
+
+  console.log(message);
+  console.log("Process Completed");
+}
+
+showDelayedMessage();
+</script>
