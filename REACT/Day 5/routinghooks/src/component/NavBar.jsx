@@ -1,0 +1,40 @@
+import React from 'react'
+import { Link} from "react-router-dom";
+const NavBar = () => {
+  return (
+    <>
+    <header>
+        <div className="bg-black text-white flex justify-between items-centre p-2">
+            <div className="mx-15">
+                Logo
+            </div>
+            <div className="mx-15 flex gap-15">
+                <Link to="/">Home</Link>
+                <Link to="/about">About</Link>
+                <Link to="/contact">Contact</Link>
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+    </header>
+    
+    
+    
+    
+    
+    
+    
+    </>
+  )
+}
+
+export default NavBar
