@@ -1,8 +1,8 @@
-import preact from '@preact/preset-vite'
+import react from '@react/preset-vite'
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [preact(),tailwindcss()],
+  plugins: [react(),tailwindcss()],
 })

@@ -1,9 +1,9 @@
 import React from 'react'
 
-co Contact = => {
+const Contact = () => {
   return (
-    <>Contact</>
+    <div>Contact</div>
   )
 }
 
-exportfault Cont
+export default Contact
